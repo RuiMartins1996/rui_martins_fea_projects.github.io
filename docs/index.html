@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MATLAB Finite Element Analysis Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+            background: #f5f7fa;
+            color: #222;
+        }
+
+        header {
+            background: #1e3a5f;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            color: #1e3a5f;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        .placeholder {
+            height: 180px;
+            background: #d8dee8;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        footer {
+            background: #1e3a5f;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+
+        a {
+            color: #1e3a5f;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .status {
+            color: #777;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MATLAB Finite Element Analysis Portfolio</h1>
+
+    <p>
+        A portfolio of finite element solvers implemented from scratch in MATLAB.
+        Developed during my PhD to demonstrate practical expertise in numerical
+        methods, finite element analysis, verification, and scientific computing.
+    </p>
+</header>
+
+<main>
+
+<section>
+
+<h2>About</h2>
+
+<p>
+Rather than relying on commercial FEA software or MATLAB's PDE Toolbox solvers,
+every project implements the complete finite element workflow manually, including
+weak formulations, element assembly, numerical integration, sparse linear algebra,
+boundary condition enforcement, and post-processing.
+</p>
+
+</section>
+
+<section>
+
+<h2>Portfolio Projects</h2>
+
+<div class="projects">
+
+<div class="card">
+
+<div class="placeholder">
+Heat Conduction Figure
+</div>
+
+<h3>Steady Heat Conduction</h3>
+
+<p class="status">🚧 In Development</p>
+
+<p>
+Finite element solution of the steady heat equation on a complex 2D geometry
+using linear triangular elements.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="placeholder">
+Stress Contour
+</div>
+
+<h3>Plane Stress Elasticity</h3>
+
+<p class="status">🚧 Planned</p>
+
+<p>
+Stress concentration around a circular hole using isoparametric finite elements,
+validated against the Kirsch analytical solution.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="placeholder">
+Vortex Street Animation
+</div>
+
+<h3>Incompressible Navier–Stokes</h3>
+
+<p class="status">🚧 Planned</p>
+
+<p>
+Transient finite element simulation of vortex shedding behind a circular cylinder,
+including drag, lift, and Strouhal number validation.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Skills Demonstrated</h2>
+
+<ul>
+    <li>Weak formulation of PDEs</li>
+    <li>Finite element discretisation</li>
+    <li>Shape functions and Gaussian quadrature</li>
+    <li>Sparse matrix assembly</li>
+    <li>Boundary condition implementation</li>
+    <li>Time integration</li>
+    <li>Linear algebra for large systems</li>
+    <li>Verification and validation</li>
+    <li>Mesh convergence studies</li>
+    <li>Scientific visualisation</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Repository</h2>
+
+<p>
+Each project contains:
+</p>
+
+<ul>
+    <li>MATLAB source code</li>
+    <li>Documentation of the governing equations</li>
+    <li>Weak form derivation</li>
+    <li>Validation against analytical or benchmark solutions</li>
+    <li>Mesh convergence studies</li>
+    <li>Publication-quality figures</li>
+</ul>
+
+<p style="margin-top:20px;">
+<a href="https://github.com/yourusername/matlab-fea-portfolio">
+View the GitHub Repository →
+</a>
+</p>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>
+MATLAB Finite Element Analysis Portfolio • Built from scratch • 2026
+</p>
+
+</footer>
+
+</body>
+</html>
